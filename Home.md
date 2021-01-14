@@ -21,10 +21,10 @@
 
 # Литература
 ## Вводная 
-1. https://www.toptal.com/finance/pricing-consultants/price-elasticity-of-demand 
-2. https://www.statworx.com/at/blog/food-for-regression-using-sales-data-to-identify-price-elasticity/ 
-3. PED with R (classic approach) https://towardsdatascience.com/price-elasticity-data-understanding-and-data-exploration-first-of-all-ae4661da2ecb 
-4. Elasticity for small datasets (Python): https://towardsdatascience.com/calculating-price-elasticity-of-demand-statistical-modeling-with-python-6adb2fa7824d 
+* https://www.toptal.com/finance/pricing-consultants/price-elasticity-of-demand 
+* https://www.statworx.com/at/blog/food-for-regression-using-sales-data-to-identify-price-elasticity/ 
+* PED with R (classic approach) https://towardsdatascience.com/price-elasticity-data-understanding-and-data-exploration-first-of-all-ae4661da2ecb 
+* Elasticity for small datasets (Python): https://towardsdatascience.com/calculating-price-elasticity-of-demand-statistical-modeling-with-python-6adb2fa7824d 
 ## Основная
 * http://rpierse.esy.es/rpierse/files/ec7.pdf - это статья/лекция про системы одновременных уравнений, проблемы при оценке уравнений по отдельности (игнорирование факта наличия второго уравнения) и методы оценки системы.
 * https://bookdown.org/ccolonescu/RPoE4/simultaneous-equations-models.html - это пример оценки СОУ в R, как раз по задаче оценки спроса/эластичности спроса. Там сказаны также проблемы модели.
