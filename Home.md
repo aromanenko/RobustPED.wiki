@@ -20,21 +20,20 @@
 # [Описание PED модели](https://github.com/aromanenko/RobustPED/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-PED-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8)
 
 # Литература
-* http://rpierse.esy.es/rpierse/files/ec7.pdf - это статья/лекция про системы одновременных уравнений, проблемы при оценке уравнений по отдельности(игнорирование факта наличия второго уравнения) и методы оценки системы.
-* https://bookdown.org/ccolonescu/RPoE4/simultaneous-equations-models.html - это пример оценки СОУ в R, как раз по задаче оценки спроса / эластичности спроса. Там сказаны также проблемы модели.
-* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.177.454&rep=rep1&type=pdf
-* Dynamic Pricing with Neural Network Demand Models and Evolutionary Algorithms (p.223).
-* The Dynamics of Price Elasticity of Demand in the Presence of Reference Price Effects
-* http://www.math.tau.ac.il/~fibich/Manuscripts/elasticity_JAMS.pd
-
-*  https://faculty.darden.virginia.edu/GBUS8630/doc/M-0805.pdf	
-* DESIGN OF PRICE AND ADVERTISING ELASTICITY MODELS
-*  
-* Machine Learning Methods to Perform Pricing Optimization. A Comparison with Standard GLMs
-* Считают ли эластичность?
-* Как работает их оптимизация цены (крупными блоками)
-* Есть ли среди литературы, так которая 1) критикует стандартный классический подход; 2) обращает внимание на проблемы малых данных;
-
+## Вводная 
+1. https://www.toptal.com/finance/pricing-consultants/price-elasticity-of-demand 
+2. https://www.statworx.com/at/blog/food-for-regression-using-sales-data-to-identify-price-elasticity/ 
+3. PED with R (classic approach) https://towardsdatascience.com/price-elasticity-data-understanding-and-data-exploration-first-of-all-ae4661da2ecb 
+4. Elasticity for small datasets (Python): https://towardsdatascience.com/calculating-price-elasticity-of-demand-statistical-modeling-with-python-6adb2fa7824d 
+## Основная
+* http://rpierse.esy.es/rpierse/files/ec7.pdf - это статья/лекция про системы одновременных уравнений, проблемы при оценке уравнений по отдельности (игнорирование факта наличия второго уравнения) и методы оценки системы.
+* https://bookdown.org/ccolonescu/RPoE4/simultaneous-equations-models.html - это пример оценки СОУ в R, как раз по задаче оценки спроса/эластичности спроса. Там сказаны также проблемы модели.
+* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.177.454&rep=rep1&type=pdf - интересует статья Dynamic Pricing with Neural Network Demand Models and Evolutionary Algorithms (p.223).
+* http://www.math.tau.ac.il/~fibich/Manuscripts/elasticity_JAMS.pd - The Dynamics of Price Elasticity of Demand in the Presence of Reference Price Effects
+* https://faculty.darden.virginia.edu/GBUS8630/doc/M-0805.pdf - DESIGN OF PRICE AND ADVERTISING ELASTICITY MODELS
+* https://hal.archives-ouvertes.fr/hal-01942038/document - Machine Learning Methods to Perform Pricing Optimization. A Comparison with Standard GLMs
 * https://www.casact.org/pubs/forum/13spforum/CompleteSpring2013.pdf Beyond the Cost Model: Understanding Price Elasticity and Its Applications
+## Расширение кругозора 
+* https://www.researchgate.net/publication/304451734_Cenovaa_elasticnost_sprosa_s_pamatu - Память эластичности
 
 
